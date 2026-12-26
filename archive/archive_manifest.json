@@ -1,0 +1,58 @@
+{
+  "problem": "PC-014513",
+  "redacted_files": [
+    "run.sbatch",
+    "pack-<redacted>-PC-14513-0..3.out",
+    "pack-<redacted>-PC-14513-0..3.err"
+  ],
+  "redaction_reason": "Omitted to avoid publishing cluster account, scratch paths, and raw scheduler metadata; original execution configuration documented neutrally in README.md.",
+  "files": [
+    {
+      "name": "problem.json",
+      "bytes": 3882,
+      "sha256": "7b5e539bd96767ce4c73d36838d0ce1b0393b3fccfcec5ae07f413dae76dc37e"
+    },
+    {
+      "name": "README.md",
+      "bytes": 1310,
+      "sha256": "8bfd75b175e871a936c437438be750e364d1e5628de8ab1e1901dac9498869d0"
+    },
+    {
+      "name": "solve.cpp",
+      "bytes": 4632,
+      "sha256": "c928fb48911013d2b77abb2be6453e8c6dfa79fa6cee5ecfd1bf654b760b782e"
+    },
+    {
+      "name": "results_0.json.gz",
+      "gz_bytes": 661312,
+      "gz_sha256": "62761e26d429535e9a742d32a4f7df2d777301c2bb3570c99e4efd51bf3e2aad",
+      "raw_name": "results_0.json",
+      "raw_bytes": 1860739,
+      "raw_sha256": "148b397b763dd6144c58b58f4740d0d72f3396c46ac111793dece6a11b1ee40a"
+    },
+    {
+      "name": "results_1.json.gz",
+      "gz_bytes": 661067,
+      "gz_sha256": "2c045b565694df0ee8dbe9f52a2a54afd6bc7a15e5628f2a685fcb8d47b3c8b8",
+      "raw_name": "results_1.json",
+      "raw_bytes": 1858773,
+      "raw_sha256": "9a7e1a7ce2fef9bd64d7ebd7bb21e5f9f03346c5441fe8d864b7caed59fea912"
+    },
+    {
+      "name": "results_2.json.gz",
+      "gz_bytes": 679536,
+      "gz_sha256": "a52545c2916505504ebc3e4d74ab6a576ad83316eb9a21a39456821aae131d24",
+      "raw_name": "results_2.json",
+      "raw_bytes": 1915671,
+      "raw_sha256": "144a9c18cac5a02038255ad68e9cfc13b3cc0d35dc3b0eda8f24a80755aaf4bf"
+    },
+    {
+      "name": "results_3.json.gz",
+      "gz_bytes": 679535,
+      "gz_sha256": "2888767df94985dbc5013a50bbeb5c0d9c1efd807d94e7840df60df7e96d25e4",
+      "raw_name": "results_3.json",
+      "raw_bytes": 1912823,
+      "raw_sha256": "8191b50fe7f1ad5d23bafb7f5765d336a90728d087256fba6e8188616ad983ab"
+    }
+  ]
+}

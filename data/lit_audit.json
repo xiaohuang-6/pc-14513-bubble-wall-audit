@@ -1,0 +1,179 @@
+{
+  "problem": "PC-014513",
+  "sources_inspected_directly": {
+    "arXiv:1910.13125": "abstract page inspected directly",
+    "arXiv:2602.02861": "abstract page inspected directly (Highlights in High-Energy Physics 2025, 1 (3), 22)",
+    "arXiv:2510.27691": "full LaTeX source inspected directly",
+    "arXiv:2607.14867": "full LaTeX source inspected directly",
+    "arXiv:2607.18207": "full LaTeX source inspected directly",
+    "arXiv:2609.11747": "full LaTeX source inspected directly"
+  },
+  "sm_htl_thermal_masses": {
+    "mg_D_coeff": "2",
+    "mg_inf_coeff": "1",
+    "mW_D_no_higgs": "5/3",
+    "mW_D_full_sm": "11/6",
+    "mW_inf_full_sm": "11/12",
+    "mW_D_rel_shift_pct": -9.091,
+    "mq_coeff": "1/6",
+    "ml_coeff": "3/32"
+  },
+  "leading_log_amplitude_positivity": {
+    "ttbar_to_gg": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 104.783951
+    },
+    "tg_to_tg": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 629.773169
+    },
+    "tq_to_tq": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 953.6
+    },
+    "Wq_to_qg": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 421.875
+    },
+    "Wg_to_qbarq": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 295.3125
+    },
+    "WW_to_qbarq": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 166.113281
+    },
+    "WW_to_lbarl": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 60.951357
+    },
+    "Wq_to_Wq": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 2466.113552
+    },
+    "Wl_to_Wl": {
+      "positive_at_test_point": true,
+      "val_unit_couplings": 830.009655
+    }
+  },
+  "bp_velocity_shifts_2607_14867": {
+    "BP1_top_mth_shift_pct": 1.961,
+    "BP1_tW_mth_shift_pct": 11.111,
+    "BP1_W_lowering_with_mth_pct": 3.846,
+    "BP2_top_mth_shift_pct": 2.083,
+    "BP2_tW_mth_shift_pct": 23.684,
+    "BP2_W_lowering_with_mth_pct": 4.082
+  },
+  "cxsm_tree_benchmark_2609_11747": {
+    "m2_calc": -15500.41,
+    "m2_table": -15500.25,
+    "m2_rel_diff": "1.042e-05",
+    "b1_calc": 11593.94,
+    "b1_table": 11592.83,
+    "b1_rel_diff": "9.550e-05",
+    "b2_calc": -31684.67,
+    "b2_table": -31684.0,
+    "b2_rel_diff": "2.104e-05",
+    "lambda_calc": 0.5113,
+    "lambda_table": 0.5114,
+    "d2_calc": 3.9214,
+    "d2_table": 3.9214,
+    "delta2_calc": 1.6855,
+    "delta2_table": 1.6855
+  },
+  "wallgo_uncertainty_table_2510_27691": {
+    "boltzmann_rows_actual": 5,
+    "boltzmann_multirow_arg_in_tex": 4,
+    "entries": {
+      "linearisation": {
+        "xSM": "0.1%",
+        "IDM": "0.01%"
+      },
+      "power_enhanced_collisions": {
+        "xSM": "90%",
+        "IDM": "300%"
+      },
+      "NLL_collisions": {
+        "xSM": null,
+        "IDM": "20%"
+      },
+      "particles_in_out_of_eq": {
+        "xSM": "30%",
+        "IDM": "400%"
+      },
+      "particle_masses": {
+        "xSM": null,
+        "IDM": "20%"
+      },
+      "nucleation_temperature": {
+        "xSM": "100%",
+        "IDM": null
+      },
+      "effective_potential": {
+        "xSM": null,
+        "IDM": "20%"
+      },
+      "tanh_ansatz_EOM_residual_not_dvw": {
+        "xSM": "50%",
+        "IDM": null
+      }
+    }
+  },
+  "upstream_catches_count": 7,
+  "upstream_catches": [
+    {
+      "source": "arXiv:2607.14867",
+      "locator": "main.tex L226 vs L328",
+      "kind": "physics_coefficient_mismatch",
+      "detail": "L226 states m_{W,D}^2 = (5/3) g_W^2 T_n^2 (omitting the SM Higgs doublet contribution g_W^2 T_n^2 / 6), while L328 states the asymptotic thermal mass m_W^2 = (11/12) g_W^2 T_n^2 = (1/2) * (11/6) g_W^2 T_n^2 (which includes the Higgs doublet). Ratio shift in m_{W,D}^2 is -1/11 = -9.091%."
+    },
+    {
+      "source": "arXiv:2607.14867",
+      "locator": "main.tex L667",
+      "kind": "typo",
+      "detail": "Verbatim text reads 'as sown in Fig.~\\ref{fig: friction benchmarks}' ('sown' -> 'shown')."
+    },
+    {
+      "source": "arXiv:2607.18207",
+      "locator": "main.tex L158 vs L227",
+      "kind": "wrong_equation_ref",
+      "detail": "L158 states 'Given our Ansatz for the wall profile in equation~\\eqref{eq:delta}', but \\label{eq:delta} (L227) labels the fluid-Ansatz distribution perturbation, not the tanh wall profile equation (L135, unlabeled)."
+    },
+    {
+      "source": "arXiv:2607.18207",
+      "locator": "main.tex L429 vs L410",
+      "kind": "process_typo_caption_mismatch",
+      "detail": "Fig. caption L429 states 'tg -> tq and t\\bar{t} -> gg', violating color/baryon conservation; body text L410 states 't\\bar{t} -> gg and tq -> tq'."
+    },
+    {
+      "source": "arXiv:2607.18207",
+      "locator": "main.tex L145",
+      "kind": "typo",
+      "detail": "Verbatim text reads 'Ocurring in the supersonic regime' ('Ocurring' -> 'Occurring')."
+    },
+    {
+      "source": "arXiv:2510.27691",
+      "locator": "main.tex L2686-2696",
+      "kind": "latex_table_span",
+      "detail": "\\multirow{4}{*}{Boltzmann} spans 5 data rows in Table tab:uncertainties_summarised."
+    },
+    {
+      "source": "arXiv:2609.11747",
+      "locator": "bubble_wall_velocity_v2.tex L908-911",
+      "kind": "omitted_factor_acknowledged_in_text",
+      "detail": "Eq. (eq:eta_B) omits the Lorentz factor gamma_w in the denominator, which the authors explicitly acknowledge on L911 citing Cline et al. (2020)."
+    }
+  ],
+  "archive_vs_literature_context": {
+    "archive_m0_sq": 0.2,
+    "sm_top_mq_sq_at_gs_1p1": 0.2017,
+    "archive_alpha_range": [
+      0.025,
+      0.1
+    ],
+    "archive_L_values": [
+      5.0,
+      20.0
+    ]
+  }
+}

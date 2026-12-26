@@ -1,0 +1,35 @@
+=== BUILD ISO C++17 SOLVER ===
+BUILD_OK warnings=0
+=== SOLVER SELFCHECK ===
+{"selfcheck":"ok","p_L5_tau05":0.00258603422968,"p_L5_tau20":0.00997274324299,"p_L20_tau20":0.00258603422968}
+=== ARCHIVE AUDIT & BIT-EXACT REPLAY ===
+Wrote archive_summary.json
+ARCHIVE_AUDIT_OK rows=8192/8192 max_trunc_vec=5.000e-10 turnover_29_30=8192/8192 no_balance=628/8192
+ARCHIVE_JSON_MATCH=OK
+=== THEOREMS 1-4 VERIFICATION ===
+THEOREMS_OK ir_log_err=3.365e-05 cpp_py_err=3.125e-08 diff_v1_err=4.883e-04 v0_eq_err=9.719e-09 bm_err=5.639e-04
+THEOREMS_JSON_MATCH=OK
+=== PRIMARY-SOURCE AUDIT ===
+LIT_AUDIT_OK catches=7 amp_checks=9/9 cxsm_benchmark=6/6
+LIT_JSON_MATCH=OK
+=== REPO HYGIENE, LEAK & MANIFEST CHECK ===
+LEAK_HITS=0 PYC_COUNT=0 ERRORS=0
+=== TAMPER SUITE ===
+  [PASS-REJECT] corrupt_archive_gz
+  [PASS-REJECT] corrupt_solve_cpp_digest
+  [PASS-REJECT] drop_one_archive_row
+  [PASS-REJECT] flip_archive_value_update_manifest
+  [PASS-REJECT] break_crn_pairing_update_manifest
+  [PASS-REJECT] wrong_sm_htl_coeff
+  [PASS-REJECT] flip_amplitude_sign
+  [PASS-REJECT] corrupt_cxsm_benchmark
+  [PASS-REJECT] corrupt_thm1_ir_coeff
+  [PASS-REJECT] corrupt_thm3_dT_sign
+  [PASS-REJECT] corrupt_thm3_bm_factor
+  [PASS-REJECT] inject_plain_leak
+  [PASS-REJECT] inject_gz_leak
+  [PASS-REJECT] unbalanced_dollar_md
+  [PASS-REJECT] corrupt_manifest_sha
+  [PASS-REJECT] inject_pyc_file
+TAMPER_TESTS_REJECTED=16/16
+SUMMARY_JSON={"archived_crn_mismatches": 0, "archived_exact_replay_rows": 8192, "archived_max_hydro_resid": "5.000e-10", "archived_max_prec9_diff": "0.000e+00", "archived_max_trunc_vec": "5.000e-10", "archived_rows": 8192, "archived_total_no_balance": 628, "archived_turnover_v0928_to_v0960": 8192, "claim_type": "partial_result", "lit_amp_positivity_checks": 9, "lit_cxsm_benchmark_checks": 6, "lit_mW_D_rel_shift_pct": -9.091, "lit_upstream_catches": 7, "problem": "PC-014513", "tamper_tests_rejected": "16/16", "thm1_cpp_py_rel_diff": "3.125e-08", "thm1_diff_const_rel_err": "8.759e-06", "thm1_ir_grazing_A_v05": "0.0567845072", "thm1_ir_grazing_rel_err": "3.365e-05", "thm2_diffusive_v1_rel_err": "4.883e-04", "thm2_mu_max_legacy": 0.98, "thm3_L_eff_L5": 2.316456, "thm3_bm_massive_exact": "0.4427700984", "thm3_bm_v09999_rel_err": "5.639e-04", "thm3_v0_eq_rel_err": "9.719e-09", "thm4_vJ_alpha01": 0.77658}
